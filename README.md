@@ -1,110 +1,73 @@
-<h1 align="center">Hola, soy Victor Pérez 👋</h1>
 <p align="center">
-  <b>Full-Stack Developer · Estudiante de Ciberseguridad (ITLA) · Infraestructura y Redes</b><br>
-  Construyo sistemas web reales para instituciones y PYMEs en República Dominicana, y documento mis laboratorios de redes, sistemas y seguridad.
+  <img src="./assets/banner.svg" alt="Victor Pérez — Full-Stack Developer · Ciberseguridad · Redes e Infraestructura" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://portafoliovp.netlify.app"><img src="https://img.shields.io/badge/Portafolio-portafoliovp.netlify.app-1e40af?style=for-the-badge&logo=netlify&logoColor=white"></a>
-  <a href="https://linkedin.com/in/victormperezfeliz"><img src="https://img.shields.io/badge/LinkedIn-victormperezfeliz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:victormanuelperezfeliz@gmail.com"><img src="https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.instagram.com/victorperez.dev"><img src="https://img.shields.io/badge/Instagram-@victorperez.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://portafoliovp.netlify.app"><img src="https://img.shields.io/badge/Portafolio-portafoliovp.netlify.app-1e40af?style=for-the-badge&logo=netlify&logoColor=white" alt="Portafolio"></a>
+  <a href="https://linkedin.com/in/victormperezfeliz"><img src="https://img.shields.io/badge/LinkedIn-victormperezfeliz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:victormanuelperezfeliz@gmail.com"><img src="https://img.shields.io/badge/Email-Escríbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.instagram.com/victorperez.dev"><img src="https://img.shields.io/badge/Instagram-@victorperez.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
----
+## 👋 Sobre mí
 
-## 🧭 Sobre mí
+Desarrollo **sistemas web completos** para instituciones y PYMEs en República Dominicana, y me estoy formando en **ciberseguridad, redes e infraestructura**. Me gusta estar en los dos lados: construir la aplicación y también el servidor, la red y la seguridad donde corre.
 
-- 💻 **Desarrollador full-stack freelance** — React, Node.js/Express y PostgreSQL (SQL puro), desplegado en VPS propios con Nginx, PM2 y Cloudflare.
-- 🛡️ **Estudiante de Tecnólogo en Ciberseguridad** en el ITLA — redes empresariales (CCNA 3), seguridad de la información, sistemas operativos y OSINT.
-- 🏢 **Pasante de TI en OPRET (Metro de Santo Domingo)** — cableado y patch panel, instalación de switch Fortinet, telefonía IP, virtualización en Proxmox, análisis de seguridad de red y help desk.
-- 🇺🇸 Seleccionado para el programa **Youth Ambassadors** (Departamento de Estado de EE.UU.).
-- 📍 Barahona, República Dominicana · Abierto a trabajo remoto.
+- 💻 **Desarrollador full-stack freelance**: React, Node.js/Express y PostgreSQL, desplegados en VPS propios con Nginx, PM2 y Cloudflare.
+- 🛡️ **Tecnólogo en Ciberseguridad (ITLA)**, en curso: redes empresariales (CCNA 3), seguridad de la información, sistemas operativos y OSINT.
+- 🏢 **Pasante de TI en OPRET (Metro de Santo Domingo)**: cableado y patch panel, switch Fortinet, telefonía IP, virtualización en Proxmox, análisis de seguridad de red y help desk.
+- 🇺🇸 Seleccionado para el programa **Youth Ambassadors**, del Departamento de Estado de EE.UU.
+- 📍 República Dominicana · 🌎 **Abierto a trabajo remoto**
 
----
+## 🧪 Laboratorios
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/V-Perezz/enterprise-networking-labs">🌐 Enterprise Networking Labs</a></h3>
+      Redes empresariales CCNA 3 en Cisco Packet Tracer, con topologías, configuración y evidencias.<br><br>
+      <code>OSPF</code> <code>ACL</code> <code>NAT/PAT</code> <code>VPN IPsec</code> <code>QoS</code> <code>VLAN</code> <code>SSH</code>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/V-Perezz/linux-sysadmin-labs">🐧 Linux SysAdmin Labs</a></h3>
+      Administración de servidores Linux con guías reproducibles, configuraciones, scripts y hardening.<br><br>
+      <code>Apache/Nginx</code> <code>TLS</code> <code>SFTP</code> <code>BIND9</code> <code>Docker</code> <code>Proxmox</code>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/V-Perezz/cybersecurity-labs">🔐 Cybersecurity Labs</a></h3>
+      <i>En preparación.</i> Firewall perimetral FortiGate, Active Directory, OSINT y escenarios de ataque → detección → bloqueo.<br><br>
+      <code>FortiGate</code> <code>AD</code> <code>Kali</code> <code>OSINT</code>
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Proyectos en producción
 
-| Proyecto | Qué es | Stack |
+| Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| **[MesGest](https://mesgest.com)** | Sistema de gestión de producción para el Movimiento Ecológico Salesiano | React · Node/Express · PostgreSQL · VPS |
-| **[natanaelgutierrez.net](https://natanaelgutierrez.net)** | Sitio institucional con panel administrativo (noticias, galería, proyectos, contacto) | React · Express · JWT · PostgreSQL |
-| **SIGES** | Plataforma centralizada para 9 centros educativos salesianos en Barahona | React · Node · PostgreSQL |
-| **Tendero** | POS y gestión de negocio para pequeños comercios | React · Node · PostgreSQL |
+| **[MesGest](https://mesgest.com)** | Gestión de producción del Movimiento Ecológico Salesiano | React · Node/Express · PostgreSQL · VPS |
+| **[natanaelgutierrez.net](https://natanaelgutierrez.net)** | Sitio con panel administrativo: noticias, galería, proyectos y contacto | React · Express · JWT · PostgreSQL |
+| **SIGES** | Plataforma centralizada para 9 centros educativos salesianos | React · Node · PostgreSQL |
+| **Tendero** | Punto de venta y gestión para pequeños comercios | React · Node · PostgreSQL |
 | **[Portafolio](https://portafoliovp.netlify.app)** | Mi portafolio personal | React · Vite · Tailwind · Framer Motion |
 
-> Varios proyectos son de clientes y su código es privado; aquí comparto lo que puedo mostrar.
+<sub>Varios proyectos son de clientes y su código es privado. En el portafolio hay capturas y detalles.</sub>
 
----
+## 🔭 En desarrollo
 
-## 🛡️ Laboratorios de redes, sistemas y ciberseguridad
-
-### 🌐 [enterprise-networking-labs](https://github.com/V-Perezz/enterprise-networking-labs)
-Redes empresariales (CCNA 3 / ENSA) en Cisco Packet Tracer, con topología, configuración y evidencias:
-
-| Lab | Temas |
-|---|---|
-| [OSPF con redundancia](https://github.com/V-Perezz/enterprise-networking-labs/tree/main/01-ospf-redundancia) | OSPFv2, convergencia y failover |
-| [Seguridad con ACL](https://github.com/V-Perezz/enterprise-networking-labs/tree/main/02-seguridad-acl) | Análisis de amenazas, ACL estándar, extendida y nombrada, protección VTY |
-| [NAT / PAT](https://github.com/V-Perezz/enterprise-networking-labs/tree/main/03-nat-pat) | NAT estático, dinámico y overload |
-| [WAN + VPN IPsec](https://github.com/V-Perezz/enterprise-networking-labs/tree/main/04-wan-vpn-ipsec) | Enlace entre sucursales y túnel site-to-site cifrado |
-| [QoS para VoIP](https://github.com/V-Perezz/enterprise-networking-labs/tree/main/05-qos-voip) | LLQ, DSCP EF/AF11 |
-| [Red empresarial jerárquica](https://github.com/V-Perezz/enterprise-networking-labs/tree/main/06-red-empresarial-jerarquica) | VLAN, SSH, CDP/LLDP, NTP, Syslog, automatización |
-
-### 🐧 [linux-sysadmin-labs](https://github.com/V-Perezz/linux-sysadmin-labs)
-Administración de servidores Linux (Sistemas Operativos 3), con guías reproducibles, configuraciones, scripts y hardening:
-
-| Lab | Temas |
-|---|---|
-| [Instalación de distros](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/01-instalacion-distros) | CentOS Stream 9/10, Ubuntu Server/Desktop, Proxmox VE |
-| [Particiones y fstab](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/03-particiones-fstab) | fdisk, UUID, recuperación desde emergency mode |
-| [Web con HTTPS](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/04-servidores-web-https) | Apache, Nginx y Python con TLS |
-| [FTP / SFTP](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/05-ftp-sftp) | vsftpd, SFTP con chroot |
-| [Correo](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/06-servidor-correo) · [DNS y DHCP](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/07-dns-dhcp) | Postfix, Dovecot, BIND9, ISC DHCP |
-| [Docker](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/08-docker) · [Virtualización](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/09-virtualizacion) | Compose, KVM, Proxmox, Hyper-V anidado |
-
-### 🛡️ [cybersecurity-labs](https://github.com/V-Perezz/cybersecurity-labs) · _en preparación_
-- 🔥 **FortiGate NGFW** — firewall perimetral desde cero en VMware y app vulnerable detrás del NGFW: ataque → detección → bloqueo.
-- 🗂️ **Active Directory** — dominio, OU, usuarios, grupos y GPO para una organización ficticia.
-- 🔎 **OSINT y Kali Linux** — reconocimiento pasivo y herramientas de auditoría.
-
----
-
-## 🧪 En desarrollo
-
-- 🤖 **AI Exposure Hunter** — plataforma EASM que analiza la superficie de exposición de un dominio autorizado (DNS, subdominios, CVE) con n8n, PostgreSQL y 4 agentes de IA locales (Ollama).
-- 🛰️ **Hackathon Agrotecnológico 2.0** (Juventud RD + Banco Agrícola) — monitor satelital de cultivos.
-
----
+- 🤖 **AI Exposure Hunter**: plataforma EASM que analiza la superficie de exposición de un dominio autorizado (DNS, subdominios, CVE) con n8n, PostgreSQL y 4 agentes de IA locales (Ollama).
+- 🛰️ **Hackathon Agrotecnológico 2.0** (Juventud RD + Banco Agrícola): monitor satelital de cultivos.
 
 ## 🧰 Tecnologías
 
-**Desarrollo:**
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
-
-**Infraestructura:**
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?logo=pm2&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?logo=proxmox&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?logo=vmware&logoColor=white)
-
-**Redes y seguridad:**
-![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?logo=cisco&logoColor=white)
-![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?logo=fortinet&logoColor=white)
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+| Área | |
+|---|---|
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white) |
+| **Infraestructura** | ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white) ![PM2](https://img.shields.io/badge/PM2-2B037A?logo=pm2&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?logo=proxmox&logoColor=white) |
+| **Redes y seguridad** | ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white) ![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?logo=fortinet&logoColor=white) ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white) |
+| **Automatización** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) |
 
 ---
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=V-Perezz&show_icons=true&theme=tokyonight&hide_border=true&locale=es">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=V-Perezz&layout=compact&theme=tokyonight&hide_border=true&locale=es">
-</p>
+<p align="center"><sub>¿Tienes un proyecto o una vacante? <a href="mailto:victormanuelperezfeliz@gmail.com">Escríbeme</a> y conversamos.</sub></p>
