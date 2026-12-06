@@ -51,9 +51,20 @@ Redes empresariales (CCNA 3 / ENSA) en Cisco Packet Tracer, con topología, conf
 | [QoS para VoIP](https://github.com/V-Perezz/enterprise-networking-labs/tree/main/05-qos-voip) | LLQ, DSCP EF/AF11 |
 | [Red empresarial jerárquica](https://github.com/V-Perezz/enterprise-networking-labs/tree/main/06-red-empresarial-jerarquica) | VLAN, SSH, CDP/LLDP, NTP, Syslog, automatización |
 
+### 🐧 [linux-sysadmin-labs](https://github.com/V-Perezz/linux-sysadmin-labs)
+Administración de servidores Linux (Sistemas Operativos 3), con guías reproducibles, configuraciones, scripts y hardening:
+
+| Lab | Temas |
+|---|---|
+| [Instalación de distros](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/01-instalacion-distros) | CentOS Stream 9/10, Ubuntu Server/Desktop, Proxmox VE |
+| [Particiones y fstab](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/03-particiones-fstab) | fdisk, UUID, recuperación desde emergency mode |
+| [Web con HTTPS](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/04-servidores-web-https) | Apache, Nginx y Python con TLS |
+| [FTP / SFTP](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/05-ftp-sftp) | vsftpd, SFTP con chroot |
+| [Correo](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/06-servidor-correo) · [DNS y DHCP](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/07-dns-dhcp) | Postfix, Dovecot, BIND9, ISC DHCP |
+| [Docker](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/08-docker) · [Virtualización](https://github.com/V-Perezz/linux-sysadmin-labs/tree/main/09-virtualizacion) | Compose, KVM, Proxmox, Hyper-V anidado |
+
 ### 🛡️ [cybersecurity-labs](https://github.com/V-Perezz/cybersecurity-labs) · _en preparación_
 - 🔥 **FortiGate NGFW** — firewall perimetral desde cero en VMware y app vulnerable detrás del NGFW: ataque → detección → bloqueo.
-- 🖥️ **Sistemas Operativos** — virtualización de Windows sobre Ubuntu y Proxmox (Hyper-V).
 - 🗂️ **Active Directory** — dominio, OU, usuarios, grupos y GPO para una organización ficticia.
 - 🔎 **OSINT y Kali Linux** — reconocimiento pasivo y herramientas de auditoría.
 
