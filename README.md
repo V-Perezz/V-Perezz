@@ -15,7 +15,7 @@ Desarrollo **sistemas web completos** para instituciones y PYMEs en República D
 
 - 💻 **Desarrollador full-stack freelance**: React, Node.js/Express y PostgreSQL, desplegados en VPS propios con Nginx, PM2 y Cloudflare.
 - 🛡️ **Tecnólogo en Ciberseguridad (ITLA)**, en curso: redes empresariales (CCNA 3), seguridad de la información, sistemas operativos y OSINT.
-- 🏢 **Pasante de TI en OPRET (Metro de Santo Domingo)**: cableado y patch panel, switch Fortinet, telefonía IP, virtualización en Proxmox, análisis de seguridad de red y help desk.
+- 🏢 **Pasante de TI en OPRET (Metro de Santo Domingo)**: cableado y patch panel, switch Fortinet (learning), telefonía IP, virtualización en Proxmox, análisis de seguridad de red y help desk.
 - 🇺🇸 Seleccionado para el programa **Youth Ambassadors**, del Departamento de Estado de EE.UU.
 - 📍 República Dominicana · 🌎 **Abierto a trabajo remoto**
 
