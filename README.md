@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Victor Pérez — Full-Stack Developer · Ciberseguridad · Redes e Infraestructura" width="100%">
+  <img src="./assets/banner.svg" alt="Victor Pérez — Blue Team en formación · Detección, respuesta y automatización" width="100%">
 </p>
 
 <p align="center">
@@ -11,13 +11,22 @@
 
 ## 👋 Sobre mí
 
-Desarrollo **sistemas web completos** para instituciones y PYMEs en República Dominicana, y me estoy formando en **ciberseguridad, redes e infraestructura**. Me gusta estar en los dos lados: construir la aplicación y también el servidor, la red y la seguridad donde corre.
+Estudio **Ciberseguridad en el ITLA** y mi enfoque es el **Blue Team**: monitorear, detectar y responder a incidentes, y automatizar lo que se pueda para responder más rápido. Vengo del desarrollo web, así que uso la programación como herramienta para construir mis propias defensas y automatizaciones.
 
-- 💻 **Desarrollador full-stack freelance**: React, Node.js/Express y PostgreSQL, desplegados en VPS propios con Nginx, PM2 y Cloudflare.
 - 🛡️ **Tecnólogo en Ciberseguridad (ITLA)**, en curso: redes empresariales (CCNA 3), seguridad de la información, sistemas operativos y OSINT.
-- 🏢 **Pasante de TI en OPRET (Metro de Santo Domingo)**: cableado y patch panel, switch Fortinet (learning), telefonía IP, virtualización en Proxmox, análisis de seguridad de red y help desk.
+- 🏢 **Pasante de TI en OPRET (Metro de Santo Domingo)**: apoyo al equipo de infraestructura y soporte (cableado y patch panel, telefonía IP, práctica con virtualización en Proxmox y help desk).
+- 💻 **Desarrollador full-stack**: sistemas web en producción con React, Node.js y PostgreSQL, sobre servidores Linux que administro yo mismo.
 - 🇺🇸 Seleccionado para el programa **Youth Ambassadors**, del Departamento de Estado de EE.UU.
-- 📍 República Dominicana · 🌎 **Abierto a trabajo remoto**
+- 📍 República Dominicana · 🌎 **Abierto a oportunidades como SOC Analyst L1, NOC o IT Support** (presencial o remoto)
+
+## 🎯 Ruta Blue Team
+
+| Etapa | Qué estoy construyendo | Estado |
+|---|---|---|
+| SIEM propio | Wazuh monitoreando servidores Linux y Windows de laboratorio | ⚪ Próximo |
+| Detección e investigación | Ataques controlados a mi lab → detección → informe de incidente | ⚪ Planificado |
+| Firewall perimetral | FortiGate: ataque → detección → bloqueo sobre una app vulnerable | 🟡 En curso |
+| Automatización | Mini SOAR con n8n: alerta → enriquecimiento de IP → notificación | ⚪ Planificado |
 
 ## 🧪 Laboratorios
 
@@ -35,13 +44,13 @@ Desarrollo **sistemas web completos** para instituciones y PYMEs en República D
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/V-Perezz/cybersecurity-labs">🔐 Cybersecurity Labs</a></h3>
-      <i>En preparación.</i> Firewall perimetral FortiGate, Active Directory, OSINT y escenarios de ataque → detección → bloqueo.<br><br>
-      <code>FortiGate</code> <code>AD</code> <code>Kali</code> <code>OSINT</code>
+      <i>En construcción.</i> Labs de Blue Team: SIEM con Wazuh, investigación de incidentes, FortiGate y automatización de respuesta.<br><br>
+      <code>SIEM</code> <code>Wazuh</code> <code>FortiGate</code> <code>IR</code> <code>n8n</code>
     </td>
   </tr>
 </table>
 
-## 🚀 Proyectos en producción
+## 🚀 Proyectos de desarrollo en producción
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
@@ -62,10 +71,10 @@ Desarrollo **sistemas web completos** para instituciones y PYMEs en República D
 
 | Área | |
 |---|---|
+| **Redes y seguridad** | ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white) ![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?logo=fortinet&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white) ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white) |
 | **Frontend** | ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white) |
 | **Infraestructura** | ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white) ![PM2](https://img.shields.io/badge/PM2-2B037A?logo=pm2&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?logo=proxmox&logoColor=white) |
-| **Redes y seguridad** | ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white) ![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?logo=fortinet&logoColor=white) ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white) |
 | **Automatización** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) |
 
 ---
